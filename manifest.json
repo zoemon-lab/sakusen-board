@@ -1,0 +1,27 @@
+{
+  "name": "サクセンボード｜動かせる作戦ボード",
+  "short_name": "サクセンボード",
+  "description": "コート：サッカー（全面・半面）／フットサル／バスケット（全面・半面）／バレーボール／ハンドボール／野球・ソフト／白紙。コマ：味方（赤）・相手（青）の人数と背番号、ボール。配置のひな形（サッカー4-4-2・4-3-3、バスケ5人、バレー6人）",
+  "id": "/sakusen-board/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
